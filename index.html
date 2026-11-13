@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charly Sandoval - Resume</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+        
+        :root {
+            --primary: #2563eb;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            background: #f8fafc;
+            padding: 40px 20px;
+        }
+        
+        .resume-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1e40af 0%, #2563eb 100%);
+            color: white;
+            padding: 40px 50px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2.25rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        
+        .header .contact {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+            font-size: 1rem;
+            opacity: 0.95;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        
+        .section {
+            padding: 32px 50px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .section:last-child {
+            border-bottom: none;
+        }
+        
+        h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #1e40af;
+            margin-bottom: 18px;
+            position: relative;
+            padding-left: 12px;
+        }
+        
+        h2::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 4px;
+            width: 4px;
+            height: 22px;
+            background: #2563eb;
+            border-radius: 9999px;
+        }
+        
+        .education, .experience, .project {
+            margin-bottom: 24px;
+        }
+        
+        .entry {
+            margin-bottom: 20px;
+        }
+        
+        .entry:last-child {
+            margin-bottom: 0;
+        }
+        
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 8px;
+        }
+        
+        .job-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #111827;
+        }
+        
+        .job-company {
+            font-size: 1rem;
+            color: #4b5563;
+        }
+        
+        .job-location {
+            font-size: 0.95rem;
+            color: #6b7280;
+            margin-top: 4px;
+        }
+        
+        .job-dates {
+            font-size: 0.95rem;
+            color: #64748b;
+            font-weight: 500;
+        }
+        
+        .bullet {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 8px;
+        }
+        
+        .bullet::before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #2563eb;
+            font-size: 0.85rem;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 12px;
+        }
+        
+        .skill {
+            background: #f1f5f9;
+            padding: 10px 16px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            color: #334155;
+        }
+        
+        .footer-note {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+            color: #64748b;
+        }
+        
+        @media (max-width: 640px) {
+            .resume-container {
+                margin: 20px;
+            }
+            .header, .section {
+                padding: 30px 24px;
+            }
+            h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <!-- HEADER -->
+        <div class="header">
+            <h1>Charly Sandoval</h1>
+            <div class="contact">
+                <div class="contact-item">
+                    <span>📧</span>
+                    <span>charlysandoval331@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <span>📱</span>
+                    <span>872-294-2564</span>
+                </div>
+                <div class="contact-item">
+                    <span>🔗</span>
+                    <span>github.com/csandoval331</span>
+                </div>
+                <div class="contact-item">
+                    <span>📍</span>
+                    <span>Chicago, IL</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- EDUCATION -->
+        <div class="section">
+            <h2>Education</h2>
+            <div class="entry">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Bachelor of Science in Computer Science</div>
+                        <div class="job-company">University of Illinois at Chicago</div>
+                        <div class="job-location">Chicago, IL</div>
+                    </div>
+                    <div class="job-dates">Fall 2021</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- EXPERIENCE -->
+        <div class="section">
+            <h2>Experience</h2>
+            
+            <div class="entry">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Quality Assurance Engineer</div>
+                        <div class="job-company">Motorola Mobility, Chicago IL</div>
+                        <div class="job-location"></div>
+                    </div>
+                    <div class="job-dates">Nov 2022 – Present</div>
+                </div>
+                <ul>
+                    <li class="bullet">Main responsibilities included testing and evaluating on pre-production mobile devices with test software that is constantly updated and improved on. With a test plan, I thoroughly tested features such as Remote Sim Unlock (RSU), Over The Air (OTA) Updates, WIFI and LTE speed test, and mobile device stress test.</li>
+                    <li class="bullet">Created and maintained scripts. Created multithreaded python scripts that automate testing on mobile devices by using python’s builtin threading library and adb commands which increased productivity by 10%. Also created windows scripts and linux scripts to automate testing.</li>
+                </ul>
+            </div>
+            
+            <div class="entry">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">DevOps Engineer</div>
+                        <div class="job-company">AVT Simulations, Chicago IL</div>
+                        <div class="job-location"></div>
+                    </div>
+                    <div class="job-dates">Jan 2022 – Oct 2022</div>
+                </div>
+                <ul>
+                    <li class="bullet">Designed and implemented robust virtual machines by configuring Active Directory Domain Services (AD DS), Active Directory Certificate Services, and Windows Server Failover Clusters that enabled high availability and secure systems.</li>
+                    <li class="bullet">Provided remote accessibility to users into secure environments by configuring Citrix Type-1 hypervisor and suite, Proxmox Type-1 hypervisor, and other services.</li>
+                    <li class="bullet">Designed and automated resilient backup strategies using Ansible YAML scripts for multi-server management and Python scripts for VM/container orchestration in Proxmox and Docker environments.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- PROJECTS -->
+        <div class="section">
+            <h2>Projects</h2>
+            <div class="entry">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Web Dev, Personal Project</div>
+                        <div class="job-company">Chicago IL</div>
+                    </div>
+                </div>
+                <ul>
+                    <li class="bullet">Designed responsive web application using Bootstrap, HTML, CSS, and Javascript that adapted to users screens such as desktops, tablets, and mobile devices.</li>
+                    <li class="bullet">Implemented the MEAN stack (Mongo, Express, Angular, and Node) with security features such as encrypted communication via HTTPS, input validation in order to enforce quality data and password authentication in order to create profiles.</li>
+                    <li class="bullet">Developed webapps and streamlined continuous deployment with docker-compose, which automated dependencies downloads and used Amazon Web Services (AWS) to effortlessly deploy to the WEB.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- SKILLS -->
+        <div class="section">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">Programming Languages: Java, Python, JavaScript, C++, HTML, CSS</div>
+                <div class="skill">Certification: CompTIA Security +</div>
+                <div class="skill">Tools: Android ADB, Docker, Proxmox, Git, MongoDB, NodeJS, Ansible, YAML Config</div>
+            </div>
+        </div>
+        
+        <div class="footer-note">
+            Resume generated • November 2026
+        </div>
+    </div>
+</body>
+</html>
